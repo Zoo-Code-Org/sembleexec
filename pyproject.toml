@@ -6,13 +6,13 @@ requires-python = ">=3.10"
 license = {text = "MIT"}
 
 dependencies = [
-    "semble>=0.8.0",
+    "semble>=0.9.0",
     "pyinstaller>=6.0",
 ]
 
 [project.optional-dependencies]
 mcp = [
-    "semble[mcp]>=0.8.0",
+    "semble[mcp]>=0.9.0",
 ]
 
 [build-system]
